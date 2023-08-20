@@ -1,3 +1,7 @@
+# NOTE! 
+The [Default] block is supported by MyData II, but has been deprecated. One should use [Template:Default] in stead. 
+Full information on Templates will be added later.
+
 # [DEFAULT] blocks
 
 Default blocks, can just be started as [DEFAULT] and it doesn't matter how many of these you put in, nor where you place them (as long as [RECORDS] is last).
